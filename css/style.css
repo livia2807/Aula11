@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+}
+
+.divPai {
+    width: 330px;
+    height: 50vw;
+    background-color: rgb(65, 26, 173);
+}
+
+.logo {
+    padding: 50px;
+}
+
+.img {
+    width: 30px;
+}
+
+.card {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 15px;
+    color: aliceblue;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 20px;
+}
+
+.final {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 290px;
+    border-top: 2px solid rgba(68, 68, 255, 0.577);
+    margin-left: -20px;
+}
+
+.card2 {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 15px;
+    color: aliceblue;
+}
+
+.Titulo {
+        margin-top: -70px;
+    color: black;
+    padding: 100px;
+}
+
+.divPai2 {
+    background-color: rgb(238, 238, 238);
+    width: 2000px;
+    height: 50vw;
+    gap: 10px;
+}
+
+.divPai3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.blocos {
+    margin-top: -50px;
+    width: 380px;
+    height: 120px;
+    background-color: rgb(255, 255, 255);
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.azul {
+    border-top: 2px solid blue;
+}
+
+.verde {
+    border-top: 2px solid rgb(0, 255, 42);
+}
+
+.vermelho {
+    border-top: 2px solid rgb(255, 0, 0);
+}
+
+.icones {
+    width: 30px;
+}
+.textoImg{
+    margin-top: 10px;
+    display: flex;
+    justify-content: left;
+    gap: 140px;
+    margin-left: 30px;
+}
+.preco{
+    color: rgb(2, 206, 94);
+    display: flex;
+    justify-content: left;
+    margin-left: 10px;
+     font-weight: bolder;
+}
+.text{
+    display: flex;
+    justify-content: left;
+    color: rgb(108, 110, 111);
+    margin-left: 10px;
+}
+.preco2{
+    display: flex;
+    justify-content: left;
+    margin-left: 10px;
+    font-weight: bolder;
+}
+.square{
+    width: 570px;
+    display: flex;
+    flex-direction: column;
+    padding-inline: 25px;
+    height: 170px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-top: 30px;
+    border-left: 4px solid gray;
+}
+.divPai4{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.estatistica{
+    display: flex;
+    justify-content: left;
+    color: rgb(77, 77, 77);
+    margin-top: 10px;
+    font-size: large;
+}
+.Produtos{
+display: flex;
+justify-content:left;
+margin-left: 20px;
+margin-top: 10px;
+}
+.Produtos2{
+    color: blue;
+    margin-right: 2px;
+}
+.topico1{
+    width: 360px;
+    height: 20px;
+    margin-top: 10px;
+    display:flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(75, 75, 75, 0.51);
+}
+.valor{
+    color: rgb(2, 206, 94);
+}
+.valor2{
+    color: rgb(255, 0, 0);
+}
+.topico2{
+    width: 360px;
+    height: 20px;
+    margin-top: 10px;
+    display:flex;
+    justify-content: space-between;
+}
+.icones{
+    width: 20px;
+    height: 20px;
+}

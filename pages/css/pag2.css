@@ -1,0 +1,108 @@
+body{
+    display: flex;
+}
+.divPai {
+    width: 330px;
+    height: 50vw;
+    background-color: rgb(65, 26, 173);
+}
+
+.logo {
+    padding: 50px;
+}
+
+.img {
+    width: 30px;
+}
+
+.card {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 15px;
+    color: aliceblue;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 20px;
+}
+
+.final {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 290px;
+    border-top: 2px solid rgba(68, 68, 255, 0.577);
+    margin-left: -20px;
+}
+.card2 {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    color: aliceblue;
+    margin-bottom: -30px;
+}
+.divPai2 {
+    background-color: rgb(238, 238, 238);
+    width: 2000px;
+    height: 50vw;
+    gap: 10px;
+}
+.Titulo {
+    margin-top: -70px;
+    color: black;
+    padding: 100px;
+    margin: left -50px;;
+}
+.divPai3{
+    display: flex;
+    justify-content: center;
+}
+.retangulo1{
+    width: 1050px;
+    height: 170px;
+    background-color: rgb(255, 255, 255);
+    margin-top: -90px;
+    border-radius: 10px;
+}
+.title{
+    margin-left: 20px;
+    font-size: large;
+    color: blue;
+}
+.textinhos{
+    display: flex;
+    margin-left: 30px;
+    gap: 250px;
+    color: rgb(58, 58, 58);
+}
+.bloco1{
+    width: 270px;
+    height: 50px;
+    background-color: rgb(254, 254, 254);
+    border: 1px solid gray;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+.descricao{
+    display: flex;
+    justify-content: left;
+    color: grey;
+    margin-left: 10px;
+}
+.bloco2{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(254, 254, 254);
+    border: 1px solid gray;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+.conjunto{
+    display: flex;
+}
+
